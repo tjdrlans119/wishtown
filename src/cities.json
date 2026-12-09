@@ -1,0 +1,427 @@
+{
+  "KR": {
+    "name": "서울",
+    "landmark": "남산 서울타워",
+    "scene": "tower"
+  },
+  "BUSAN": {
+    "name": "부산",
+    "landmark": "광안리해수욕장 · 광안대교",
+    "scene": "bridge"
+  },
+  "DAEGU": {
+    "name": "대구",
+    "landmark": "83타워",
+    "scene": "tower"
+  },
+  "INCHEON": {
+    "name": "인천",
+    "landmark": "인천국제공항",
+    "scene": "modern"
+  },
+  "GWANGJU": {
+    "name": "광주",
+    "landmark": "국립아시아문화전당",
+    "scene": "modern"
+  },
+  "DAEJEON": {
+    "name": "대전",
+    "landmark": "엑스포다리",
+    "scene": "bridge"
+  },
+  "ULSAN": {
+    "name": "울산",
+    "landmark": "대왕암공원",
+    "scene": "mountain"
+  },
+  "SEJONG": {
+    "name": "세종",
+    "landmark": "국립세종수목원",
+    "scene": "park"
+  },
+  "SUWON": {
+    "name": "수원",
+    "landmark": "수원화성",
+    "scene": "fort"
+  },
+  "SEONGNAM": {
+    "name": "성남",
+    "landmark": "남한산성 유원지",
+    "scene": "park"
+  },
+  "UIJEONGBU": {
+    "name": "의정부",
+    "landmark": "의정부 부대찌개거리",
+    "scene": "modern"
+  },
+  "ANYANG": {
+    "name": "안양",
+    "landmark": "안양예술공원",
+    "scene": "park"
+  },
+  "BUCHEON": {
+    "name": "부천",
+    "landmark": "한국만화박물관",
+    "scene": "modern"
+  },
+  "GWANGMYEONG": {
+    "name": "광명",
+    "landmark": "광명동굴",
+    "scene": "mountain"
+  },
+  "PYEONGTAEK": {
+    "name": "평택",
+    "landmark": "평택호 관광단지",
+    "scene": "lake"
+  },
+  "DONGDUCHEON": {
+    "name": "동두천",
+    "landmark": "소요산",
+    "scene": "mountain"
+  },
+  "ANSAN": {
+    "name": "안산",
+    "landmark": "대부도 방아머리해변",
+    "scene": "coast"
+  },
+  "GOYANG": {
+    "name": "고양",
+    "landmark": "일산호수공원",
+    "scene": "lake"
+  },
+  "GWACHEON": {
+    "name": "과천",
+    "landmark": "국립현대미술관 과천",
+    "scene": "modern"
+  },
+  "GURI": {
+    "name": "구리",
+    "landmark": "동구릉",
+    "scene": "park"
+  },
+  "NAMYANGJU": {
+    "name": "남양주",
+    "landmark": "정약용유적지",
+    "scene": "temple"
+  },
+  "OSAN": {
+    "name": "오산",
+    "landmark": "독산성",
+    "scene": "fort"
+  },
+  "SIHEUNG": {
+    "name": "시흥",
+    "landmark": "갯골생태공원",
+    "scene": "park"
+  },
+  "GUNPO": {
+    "name": "군포",
+    "landmark": "철쭉동산",
+    "scene": "park"
+  },
+  "UIWANG": {
+    "name": "경기",
+    "landmark": "의왕 왕송호수",
+    "scene": "lake"
+  },
+  "HANAM": {
+    "name": "하남",
+    "landmark": "미사경정공원",
+    "scene": "lake"
+  },
+  "YONGIN": {
+    "name": "용인",
+    "landmark": "한국민속촌",
+    "scene": "temple"
+  },
+  "PAJU": {
+    "name": "파주",
+    "landmark": "임진각 평화누리",
+    "scene": "park"
+  },
+  "ICHEON": {
+    "name": "이천",
+    "landmark": "이천도자예술마을",
+    "scene": "temple"
+  },
+  "ANSEONG": {
+    "name": "안성",
+    "landmark": "안성팜랜드",
+    "scene": "park"
+  },
+  "GIMPO": {
+    "name": "김포",
+    "landmark": "김포아라뱃길",
+    "scene": "lake"
+  },
+  "HWASEONG": {
+    "name": "화성",
+    "landmark": "제부도",
+    "scene": "coast"
+  },
+  "GG_GWANGJU": {
+    "name": "광주(경기)",
+    "landmark": "남한산성",
+    "scene": "fort"
+  },
+  "YANGJU": {
+    "name": "양주",
+    "landmark": "양주시립장욱진미술관",
+    "scene": "modern"
+  },
+  "POCHEON": {
+    "name": "포천",
+    "landmark": "포천아트밸리",
+    "scene": "lake"
+  },
+  "YEOJU": {
+    "name": "여주",
+    "landmark": "신륵사",
+    "scene": "temple"
+  },
+  "CHUNCHEON": {
+    "name": "춘천",
+    "landmark": "소양강 스카이워크",
+    "scene": "bridge"
+  },
+  "WONJU": {
+    "name": "원주",
+    "landmark": "소금산 출렁다리",
+    "scene": "bridge"
+  },
+  "GANGNEUNG": {
+    "name": "강릉",
+    "landmark": "경포대",
+    "scene": "temple"
+  },
+  "DONGHAE": {
+    "name": "동해",
+    "landmark": "추암 촛대바위",
+    "scene": "coast"
+  },
+  "TAEBAEK": {
+    "name": "태백",
+    "landmark": "태백산",
+    "scene": "mountain"
+  },
+  "SOKCHO": {
+    "name": "속초",
+    "landmark": "설악산 권금성",
+    "scene": "mountain"
+  },
+  "SAMCHEOK": {
+    "name": "삼척",
+    "landmark": "해신당공원",
+    "scene": "coast"
+  },
+  "CHEONGJU": {
+    "name": "청주",
+    "landmark": "청남대",
+    "scene": "park"
+  },
+  "CHUNGJU": {
+    "name": "충주",
+    "landmark": "탄금대",
+    "scene": "temple"
+  },
+  "JECHEON": {
+    "name": "제천",
+    "landmark": "청풍호",
+    "scene": "lake"
+  },
+  "CHEONAN": {
+    "name": "천안",
+    "landmark": "독립기념관",
+    "scene": "modern"
+  },
+  "GONGJU": {
+    "name": "공주",
+    "landmark": "공산성",
+    "scene": "fort"
+  },
+  "BOREONG": {
+    "name": "보령",
+    "landmark": "대천해수욕장",
+    "scene": "coast"
+  },
+  "ASAN": {
+    "name": "아산",
+    "landmark": "현충사",
+    "scene": "temple"
+  },
+  "SEOSAN": {
+    "name": "서산",
+    "landmark": "해미읍성",
+    "scene": "fort"
+  },
+  "NONSAN": {
+    "name": "논산",
+    "landmark": "탑정호 출렁다리",
+    "scene": "bridge"
+  },
+  "GYERYONG": {
+    "name": "계룡",
+    "landmark": "계룡 사계고택",
+    "scene": "temple"
+  },
+  "DANGJIN": {
+    "name": "당진",
+    "landmark": "삽교호 관광지",
+    "scene": "coast"
+  },
+  "JEONJU": {
+    "name": "전주",
+    "landmark": "전주 한옥마을",
+    "scene": "temple"
+  },
+  "GUNSAN": {
+    "name": "군산",
+    "landmark": "군산 근대역사박물관",
+    "scene": "modern"
+  },
+  "IKSAN": {
+    "name": "익산",
+    "landmark": "미륵사지",
+    "scene": "temple"
+  },
+  "JEONGEUP": {
+    "name": "정읍",
+    "landmark": "내장산",
+    "scene": "mountain"
+  },
+  "NAMWON": {
+    "name": "남원",
+    "landmark": "광한루원",
+    "scene": "temple"
+  },
+  "GIMJE": {
+    "name": "김제",
+    "landmark": "벽골제",
+    "scene": "park"
+  },
+  "MOKPO": {
+    "name": "목포",
+    "landmark": "목포 해상케이블카",
+    "scene": "coast"
+  },
+  "YEOSU": {
+    "name": "여수",
+    "landmark": "오동도",
+    "scene": "coast"
+  },
+  "SUNCHEON": {
+    "name": "순천",
+    "landmark": "순천만국가정원",
+    "scene": "park"
+  },
+  "NAJU": {
+    "name": "나주",
+    "landmark": "나주 금성관",
+    "scene": "temple"
+  },
+  "GWANGYANG": {
+    "name": "광양",
+    "landmark": "광양매화마을",
+    "scene": "park"
+  },
+  "POHANG": {
+    "name": "포항",
+    "landmark": "호미곶 상생의 손",
+    "scene": "coast"
+  },
+  "GYEONGJU": {
+    "name": "경주",
+    "landmark": "불국사",
+    "scene": "temple"
+  },
+  "GIMCHEON": {
+    "name": "김천",
+    "landmark": "직지사",
+    "scene": "temple"
+  },
+  "ANDONG": {
+    "name": "안동",
+    "landmark": "안동 하회마을",
+    "scene": "temple"
+  },
+  "GUMI": {
+    "name": "구미",
+    "landmark": "금오산",
+    "scene": "mountain"
+  },
+  "YEONGJU": {
+    "name": "영주",
+    "landmark": "부석사",
+    "scene": "temple"
+  },
+  "YEONGCHEON": {
+    "name": "영천",
+    "landmark": "보현산 천문대",
+    "scene": "tower"
+  },
+  "SANGJU": {
+    "name": "상주",
+    "landmark": "경천섬",
+    "scene": "lake"
+  },
+  "MUNGYEONG": {
+    "name": "문경",
+    "landmark": "문경새재",
+    "scene": "fort"
+  },
+  "GYEONGSAN": {
+    "name": "경산",
+    "landmark": "팔공산 갓바위",
+    "scene": "mountain"
+  },
+  "CHANGWON": {
+    "name": "창원",
+    "landmark": "주남저수지",
+    "scene": "lake"
+  },
+  "JINJU": {
+    "name": "진주",
+    "landmark": "진주성",
+    "scene": "fort"
+  },
+  "TONGYEONG": {
+    "name": "통영",
+    "landmark": "동피랑 벽화마을",
+    "scene": "coast"
+  },
+  "SACHEON": {
+    "name": "사천",
+    "landmark": "사천바다케이블카",
+    "scene": "coast"
+  },
+  "GIMHAE": {
+    "name": "김해",
+    "landmark": "수로왕릉",
+    "scene": "temple"
+  },
+  "MIRYANG": {
+    "name": "밀양",
+    "landmark": "영남루",
+    "scene": "temple"
+  },
+  "GEOJE": {
+    "name": "거제",
+    "landmark": "바람의 언덕",
+    "scene": "coast"
+  },
+  "YANGSAN": {
+    "name": "양산",
+    "landmark": "통도사",
+    "scene": "temple"
+  },
+  "JEJU": {
+    "name": "제주",
+    "landmark": "용두암",
+    "scene": "coast"
+  },
+  "SEOGWIPO": {
+    "name": "서귀포",
+    "landmark": "성산일출봉",
+    "scene": "mountain"
+  }
+}

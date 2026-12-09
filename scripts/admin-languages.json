@@ -1,0 +1,454 @@
+{
+  "WishLock 운영실": [
+    "WishLock Operations",
+    "WishLock 運営室"
+  ],
+  "새로고침": [
+    "Refresh",
+    "更新"
+  ],
+  "지역별 맵 편집": [
+    "City map editor",
+    "地域別マップ編集"
+  ],
+  "지역": [
+    "City",
+    "地域"
+  ],
+  "도구를 고르고 점선 안을 누르세요. 추가한 오브제는 드래그해 옮긴 뒤 저장할 수 있습니다.": [
+    "Choose a tool and click inside the dotted boundary. Drag an added object to move it, then save.",
+    "ツールを選び、点線の内側をクリックしてください。追加したオブジェクトはドラッグで移動し、保存できます。"
+  ],
+  "지도를 불러오는 중입니다.": [
+    "Loading map…",
+    "地図を読み込み中…"
+  ],
+  "기존 오브제 삭제": [
+    "Remove selected object",
+    "選択中のオブジェクトを削除"
+  ],
+  "종류": [
+    "Type",
+    "種類"
+  ],
+  "이름": [
+    "Name",
+    "名前"
+  ],
+  "지도에 표시할 이름": [
+    "Map label",
+    "地図に表示する名前"
+  ],
+  "가로": [
+    "X",
+    "横"
+  ],
+  "세로": [
+    "Y",
+    "縦"
+  ],
+  "크기": [
+    "Scale",
+    "大きさ"
+  ],
+  "회전": [
+    "Rotation",
+    "回転"
+  ],
+  "배치 저장": [
+    "Save placement",
+    "配置を保存"
+  ],
+  "새 오브제": [
+    "New object",
+    "新規オブジェクト"
+  ],
+  "삭제": [
+    "Delete",
+    "削除"
+  ],
+  "현재 월드 접속": [
+    "Players online",
+    "現在の接続人数"
+  ],
+  "건설 제안": [
+    "Building suggestions",
+    "建設提案"
+  ],
+  "도시 추천": [
+    "City nominations",
+    "街の推薦"
+  ],
+  "월별 공개 도시": [
+    "Monthly openings",
+    "月別の公開都市"
+  ],
+  "신고 검토": [
+    "Review reports",
+    "通報の確認"
+  ],
+  "운영중": [
+    "Open",
+    "運営中"
+  ],
+  "운영중지": [
+    "Closed",
+    "運営停止中"
+  ],
+  "운영 중지": [
+    "Close city",
+    "運営を停止"
+  ],
+  "운영 시작": [
+    "Open city",
+    "運営を開始"
+  ],
+  "선택 · 이동": [
+    "Select / move",
+    "選択・移動"
+  ],
+  "수정 저장": [
+    "Save changes",
+    "変更を保存"
+  ],
+  "빈 땅을 누르면 배치 위치가 지정됩니다.": [
+    "Click open ground to choose a spot.",
+    "空き地をクリックして配置場所を選べます。"
+  ],
+  "나무": [
+    "Tree",
+    "木"
+  ],
+  "건물": [
+    "Building",
+    "建物"
+  ],
+  "벤치": [
+    "Bench",
+    "ベンチ"
+  ],
+  "가로등": [
+    "Streetlight",
+    "街灯"
+  ],
+  "소원학교": [
+    "Wish School",
+    "願いの学校"
+  ],
+  "편집할 오브제를 누르세요.": [
+    "Select an object to edit.",
+    "編集するオブジェクトを選んでください。"
+  ],
+  "배치 가능 영역": [
+    "Editable area",
+    "配置可能エリア"
+  ],
+  "현재 지역의 3D 지도": [
+    "3D city map",
+    "選択中の地域の3Dマップ"
+  ],
+  "저장했습니다.": [
+    "Saved.",
+    "保存しました。"
+  ],
+  "저장하지 못했습니다. 새로고침해 주세요.": [
+    "Couldn’t save. Refresh and try again.",
+    "保存できませんでした。更新して再度お試しください。"
+  ],
+  "아직 추천이 없습니다.": [
+    "No nominations yet.",
+    "まだ推薦はありません。"
+  ],
+  "첫 추첨을 기다리고 있습니다.": [
+    "Waiting for the first draw.",
+    "初回の抽選を待っています。"
+  ],
+  "제안 처리 상태": [
+    "Suggestion status",
+    "提案の対応状況"
+  ],
+  "반려 사유를 입력하세요": [
+    "Enter the reason for declining",
+    "見送りの理由を入力"
+  ],
+  "반려 사유": [
+    "Reason for declining",
+    "見送りの理由"
+  ],
+  "저장": [
+    "Save",
+    "保存"
+  ],
+  "접수된 제안이 없습니다.": [
+    "No suggestions yet.",
+    "まだ提案はありません。"
+  ],
+  "참여 데이터를 불러오지 못했습니다.": [
+    "Couldn’t load community activity.",
+    "参加状況を読み込めませんでした。"
+  ],
+  "소원·응원": [
+    "Wish or cheer",
+    "願い・応援"
+  ],
+  "캐릭터 이름": [
+    "Character name",
+    "キャラクター名"
+  ],
+  "검토 완료": [
+    "Mark reviewed",
+    "確認済みにする"
+  ],
+  "콘텐츠 숨김": [
+    "Hide content",
+    "コンテンツを非表示"
+  ],
+  "대기 중인 신고가 없습니다.": [
+    "No reports awaiting review.",
+    "未対応の通報はありません。"
+  ],
+  "운영 Supabase 연결이 필요합니다.": [
+    "Connect the production Supabase project.",
+    "運営用のSupabaseに接続してください。"
+  ],
+  "신고를 불러오지 못했습니다. 서버 설정을 확인하세요.": [
+    "Couldn’t load reports. Check the server settings.",
+    "通報を読み込めませんでした。サーバー設定をご確認ください。"
+  ],
+  "내보내기": [
+    "Kick",
+    "退出させる"
+  ],
+  "차단": [
+    "Block",
+    "ブロック"
+  ],
+  "접속 중인 유저가 없습니다.": [
+    "No players online.",
+    "接続中のプレイヤーはいません。"
+  ],
+  "접속 인원을 불러오지 못했습니다.": [
+    "Couldn’t load online players.",
+    "接続人数を読み込めませんでした。"
+  ],
+  "추가로 배치한 오브제가 없습니다.": [
+    "No objects added yet.",
+    "まだ追加したオブジェクトはありません。"
+  ],
+  "맵을 불러오지 못했습니다.": [
+    "Couldn’t load the map.",
+    "地図を読み込めませんでした。"
+  ],
+  "이 브라우저에서 3D 지도를 열 수 없습니다.": [
+    "This browser could not open the 3D map.",
+    "このブラウザでは3Dマップを開けません。"
+  ],
+  "배치 위치 지정됨 · 종류를 고르고 저장하세요.": [
+    "Position set. Choose the type and save.",
+    "配置場所を指定しました。種類を選んで保存してください。"
+  ],
+  "월드 안쪽의 땅을 선택해 주세요.": [
+    "Choose a spot inside the boundary.",
+    "エリア内の地面を選んでください。"
+  ],
+  "지역 상태를 저장하지 못했습니다.": [
+    "Couldn’t save city status.",
+    "地域の運営状態を保存できませんでした。"
+  ],
+  "맵을 저장했습니다.": [
+    "Map saved.",
+    "地図を保存しました。"
+  ],
+  "맵을 저장하지 못했습니다.": [
+    "Couldn’t save the map.",
+    "地図を保存できませんでした。"
+  ],
+  "이 오브제를 삭제할까요?": [
+    "Delete this object?",
+    "このオブジェクトを削除しますか？"
+  ],
+  "이 유저를 월드에서 내보내고 재입장을 차단할까요?": [
+    "Remove this player and block future entry?",
+    "このプレイヤーを退出させ、再入場を禁止しますか？"
+  ],
+  "이 유저를 월드에서 내보낼까요? 잠시 후 다시 입장할 수 있습니다.": [
+    "Remove this player? They can rejoin shortly.",
+    "このプレイヤーを退出させますか？しばらくすると再入場できます。"
+  ],
+  "이 콘텐츠를 숨기고 신고를 종결할까요?": [
+    "Hide this content and close the report?",
+    "コンテンツを非表示にして通報を完了しますか？"
+  ],
+  "을 놓을 위치를 누르세요.": [
+    " · Choose a spot.",
+    "の配置場所を選んでください。"
+  ],
+  " 선택됨": [
+    " selected",
+    "を選択中"
+  ],
+  " 선택됨 · 빈 땅을 눌러 이동할 수 있습니다.": [
+    " selected · Click open ground to move it.",
+    "を選択中・空き地を押すと移動できます。"
+  ],
+  " 복원": [
+    " · Restore",
+    "を復元"
+  ],
+  " 수정": [
+    " · Edit",
+    "を編集"
+  ],
+  "을(를) 삭제할까요?": [
+    " · Remove this object?",
+    "を削除しますか？"
+  ],
+  " 지역의 운영을 중지할까요?": [
+    " · Close this city?",
+    "の運営を停止しますか？"
+  ],
+  "명": [
+    " players",
+    "人"
+  ],
+  "명 추천": [
+    " votes",
+    "人が推薦"
+  ],
+  "접수": [
+    "Received",
+    "受付済み"
+  ],
+  "검토 중": [
+    "Under review",
+    "検討中"
+  ],
+  "채택": [
+    "Accepted",
+    "採用"
+  ],
+  "보류": [
+    "On hold",
+    "保留"
+  ],
+  "반려": [
+    "Declined",
+    "見送り"
+  ],
+  "반영 완료": [
+    "Built",
+    "実装済み"
+  ],
+  "소원상자": [
+    "Wish box",
+    "願いの箱"
+  ],
+  "남산 카페": [
+    "Namsan Café",
+    "南山カフェ"
+  ],
+  "공원 벤치": [
+    "Park bench",
+    "公園のベンチ"
+  ],
+  "야외 운동기구": [
+    "Outdoor gym",
+    "屋外トレーニング広場"
+  ],
+  "단풍나무": [
+    "Maple tree",
+    "もみじの木"
+  ],
+  "남산 호수": [
+    "Namsan Lake",
+    "南山の湖"
+  ],
+  "불국사": [
+    "Bulguksa Temple",
+    "仏国寺"
+  ],
+  "철도대학교": [
+    "Railway College",
+    "鉄道大学"
+  ],
+  "이름·영역 표시": [
+    "Show labels and boundaries",
+    "名前と範囲を表示"
+  ],
+  "크리스마스 트리": [
+    "Christmas tree",
+    "クリスマスツリー"
+  ],
+  "운영준비중": [
+    "Preparing",
+    "準備中"
+  ],
+  "운영 상태": [
+    "City status",
+    "運営状態"
+  ],
+  "낚시 호수": [
+    "Fishing pond",
+    "釣り池"
+  ],
+  "카페": [
+    "Café",
+    "カフェ"
+  ],
+  "운동기구": [
+    "Exercise equipment",
+    "運動器具"
+  ],
+  "시설": [
+    "Facility",
+    "施設"
+  ],
+  "지도에서 위치를 클릭하세요.": [
+    "Click a spot on the map.",
+    "地図上の配置場所をクリックしてください。"
+  ],
+  "시설을 선택하거나 드래그하세요.": [
+    "Select or drag a facility.",
+    "施設を選択またはドラッグしてください。"
+  ],
+  "위치를 확인한 뒤 저장하세요.": [
+    "Check the position, then save.",
+    "位置を確認して保存してください。"
+  ],
+  "저장하기": [
+    "Save",
+    "保存する"
+  ],
+  "취소": [
+    "Cancel",
+    "キャンセル"
+  ],
+  "시설을 고른 뒤 지도에 올려 보세요. 클릭하면 위치가 고정됩니다. 기존 시설은 드래그로 옮기세요.": [
+    "Choose a facility and hover over the map. Click to pin it, or drag an existing facility.",
+    "施設を選んで地図にカーソルを合わせ、クリックで位置を決めます。既存の施設はドラッグして移動できます。"
+  ],
+  "입력한 내용을 확인해 주세요.": [
+    "Check the values and try again.",
+    "入力内容をご確認ください。"
+  ],
+  "배치 한도에 도달했습니다.": [
+    "The map has reached its object limit.",
+    "配置数の上限に達しました。"
+  ],
+  "대상을 찾지 못했습니다. 새로고침해 주세요.": [
+    "Object unavailable. Refresh the map.",
+    "対象が見つかりません。更新してください。"
+  ],
+  "권한을 확인해 주세요.": [
+    "Check your access permissions.",
+    "権限をご確認ください。"
+  ],
+  "운영실에 다시 로그인해 주세요.": [
+    "Sign in to operations again.",
+    "運営室に再ログインしてください。"
+  ],
+  "잠시 후 다시 시도해 주세요.": [
+    "Please try again shortly.",
+    "しばらくしてから再度お試しください。"
+  ]
+}

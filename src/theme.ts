@@ -1,0 +1,15 @@
+export const theme = {
+  bg: '#F9F6F0',
+  surface: '#F2EDE4',
+  ink: '#2C2825',
+  muted: '#7A7267',
+  accent: '#C85A48',
+  action: '#A34637',
+  gold: '#C9A25D',
+  line: '#E5DFD3',
+  white: '#FFFCF7',
+  green: '#536754',
+  serif: 'Jua_400Regular',
+  rounded: 'Jua_400Regular',
+  space: { xs: 8, sm: 12, md: 20, lg: 28, xl: 40 },
+} as const

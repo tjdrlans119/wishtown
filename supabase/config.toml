@@ -1,0 +1,8 @@
+project_id = "wishlock"
+
+
+[functions.notify]
+verify_jwt = false
+
+[functions.account]
+verify_jwt = false

@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "위시타운",
+    "slug": "wishlock",
+    "scheme": "wishlock",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "icon": "./assets/icon.png",
+    "ios": {
+      "bundleIdentifier": "com.wishlock.diary",
+      "supportsTablet": false
+    },
+    "android": {
+      "package": "com.wishlock.diary",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive.png",
+        "backgroundColor": "#F9F6F0"
+      },
+      "blockedPermissions": [
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.READ_MEDIA_VIDEO",
+        "android.permission.READ_MEDIA_AUDIO",
+        "android.permission.READ_MEDIA_VISUAL_USER_SELECTED"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-notifications",
+      [
+        "expo-media-library",
+        {
+          "savePhotosPermission": "이미지 저장을 누르면 소원 카드를 사진 보관함에 저장합니다.",
+          "granularPermissions": []
+        }
+      ],
+      "expo-sharing",
+      "expo-status-bar",
+      "expo-font",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": false,
+          "recordAudioAndroid": false,
+          "enableBackgroundPlayback": false
+        }
+      ]
+    ],
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "animals": ["cat", "rabbit", "dog", "bear", "panda", "otter", "hamster"],
+  "ears": ["pointed", "round", "long", "antennae", "floppy", "tinyEars", "heartEars"],
+  "eyes": ["dotEyes", "glasses", "sunglasses", "lineEyes", "starEyes", "sleepyEyes", "winkEyes"],
+  "blushes": ["pinkBlush", "peachBlush", "berryBlush", "coralBlush", "lavenderBlush", "apricotBlush", "roseBlush"],
+  "accessories": ["none", "leaf", "ribbon", "flowerPin", "starPin", "crown", "beret"],
+  "heldItems": ["handbag", "partyBalloon", "candy", "chocolate", "bouquet", "teddy", "lantern"]
+}

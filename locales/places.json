@@ -1,0 +1,852 @@
+{
+  "KR": {
+    "en": [
+      "Seoul",
+      "N Seoul Tower"
+    ],
+    "ja": [
+      "ソウル",
+      "南山ソウルタワー"
+    ]
+  },
+  "BUSAN": {
+    "en": [
+      "Busan",
+      "Gwangalli Beach & Gwangan Bridge"
+    ],
+    "ja": [
+      "釜山",
+      "広安里海水浴場・広安大橋"
+    ]
+  },
+  "DAEGU": {
+    "en": [
+      "Daegu",
+      "83 Tower"
+    ],
+    "ja": [
+      "大邱",
+      "83タワー"
+    ]
+  },
+  "INCHEON": {
+    "en": [
+      "Incheon",
+      "Incheon International Airport"
+    ],
+    "ja": [
+      "仁川",
+      "仁川国際空港"
+    ]
+  },
+  "GWANGJU": {
+    "en": [
+      "Gwangju",
+      "Asia Culture Center"
+    ],
+    "ja": [
+      "光州",
+      "国立アジア文化殿堂"
+    ]
+  },
+  "DAEJEON": {
+    "en": [
+      "Daejeon",
+      "Expo Bridge"
+    ],
+    "ja": [
+      "大田",
+      "エキスポ橋"
+    ]
+  },
+  "ULSAN": {
+    "en": [
+      "Ulsan",
+      "Daewangam Park"
+    ],
+    "ja": [
+      "蔚山",
+      "大王岩公園"
+    ]
+  },
+  "SEJONG": {
+    "en": [
+      "Sejong",
+      "Sejong National Arboretum"
+    ],
+    "ja": [
+      "世宗",
+      "国立世宗樹木園"
+    ]
+  },
+  "SUWON": {
+    "en": [
+      "Suwon",
+      "Hwaseong Fortress"
+    ],
+    "ja": [
+      "水原",
+      "水原華城"
+    ]
+  },
+  "SEONGNAM": {
+    "en": [
+      "Seongnam",
+      "Namhansanseong Park"
+    ],
+    "ja": [
+      "城南",
+      "南漢山城公園"
+    ]
+  },
+  "UIJEONGBU": {
+    "en": [
+      "Uijeongbu",
+      "Budae-jjigae Street"
+    ],
+    "ja": [
+      "議政府",
+      "議政府プデチゲ通り"
+    ]
+  },
+  "ANYANG": {
+    "en": [
+      "Anyang",
+      "Anyang Art Park"
+    ],
+    "ja": [
+      "安養",
+      "安養芸術公園"
+    ]
+  },
+  "BUCHEON": {
+    "en": [
+      "Bucheon",
+      "Korea Manhwa Museum"
+    ],
+    "ja": [
+      "富川",
+      "韓国漫画博物館"
+    ]
+  },
+  "GWANGMYEONG": {
+    "en": [
+      "Gwangmyeong",
+      "Gwangmyeong Cave"
+    ],
+    "ja": [
+      "光明",
+      "光明洞窟"
+    ]
+  },
+  "PYEONGTAEK": {
+    "en": [
+      "Pyeongtaek",
+      "Pyeongtaek Lake Resort"
+    ],
+    "ja": [
+      "平沢",
+      "平沢湖観光団地"
+    ]
+  },
+  "DONGDUCHEON": {
+    "en": [
+      "Dongducheon",
+      "Soyosan Mountain"
+    ],
+    "ja": [
+      "東豆川",
+      "逍遥山"
+    ]
+  },
+  "ANSAN": {
+    "en": [
+      "Ansan",
+      "Bangameori Beach"
+    ],
+    "ja": [
+      "安山",
+      "大阜島パンアモリ海水浴場"
+    ]
+  },
+  "GOYANG": {
+    "en": [
+      "Goyang",
+      "Ilsan Lake Park"
+    ],
+    "ja": [
+      "高陽",
+      "一山湖水公園"
+    ]
+  },
+  "GWACHEON": {
+    "en": [
+      "Gwacheon",
+      "National Museum of Modern and Contemporary Art, Gwacheon"
+    ],
+    "ja": [
+      "果川",
+      "国立現代美術館・果川"
+    ]
+  },
+  "GURI": {
+    "en": [
+      "Guri",
+      "Donggureung Royal Tombs"
+    ],
+    "ja": [
+      "九里",
+      "東九陵"
+    ]
+  },
+  "NAMYANGJU": {
+    "en": [
+      "Namyangju",
+      "Jeong Yak-yong Historic Site"
+    ],
+    "ja": [
+      "南楊州",
+      "丁若鏞遺跡"
+    ]
+  },
+  "OSAN": {
+    "en": [
+      "Osan",
+      "Doksanseong Fortress"
+    ],
+    "ja": [
+      "烏山",
+      "禿山城"
+    ]
+  },
+  "SIHEUNG": {
+    "en": [
+      "Siheung",
+      "Gaetgol Eco Park"
+    ],
+    "ja": [
+      "始興",
+      "ケッコル生態公園"
+    ]
+  },
+  "GUNPO": {
+    "en": [
+      "Gunpo",
+      "Royal Azalea Hill"
+    ],
+    "ja": [
+      "軍浦",
+      "ツツジの丘"
+    ]
+  },
+  "UIWANG": {
+    "en": [
+      "Gyeonggi",
+      "Uiwang Wangsong Lake"
+    ],
+    "ja": [
+      "京畿",
+      "義王・旺松湖"
+    ]
+  },
+  "HANAM": {
+    "en": [
+      "Hanam",
+      "Misa Rowing Park"
+    ],
+    "ja": [
+      "河南",
+      "渼沙競艇公園"
+    ]
+  },
+  "YONGIN": {
+    "en": [
+      "Yongin",
+      "Korean Folk Village"
+    ],
+    "ja": [
+      "龍仁",
+      "韓国民俗村"
+    ]
+  },
+  "PAJU": {
+    "en": [
+      "Paju",
+      "Imjingak Pyeonghwa Nuri Park"
+    ],
+    "ja": [
+      "坡州",
+      "臨津閣平和ヌリ公園"
+    ]
+  },
+  "ICHEON": {
+    "en": [
+      "Icheon",
+      "Icheon Ceramics Village"
+    ],
+    "ja": [
+      "利川",
+      "利川陶磁芸術村"
+    ]
+  },
+  "ANSEONG": {
+    "en": [
+      "Anseong",
+      "Anseong Farmland"
+    ],
+    "ja": [
+      "安城",
+      "安城ファームランド"
+    ]
+  },
+  "GIMPO": {
+    "en": [
+      "Gimpo",
+      "Gimpo Ara Waterway"
+    ],
+    "ja": [
+      "金浦",
+      "金浦アラベッキル"
+    ]
+  },
+  "HWASEONG": {
+    "en": [
+      "Hwaseong",
+      "Jebudo Island"
+    ],
+    "ja": [
+      "華城",
+      "済扶島"
+    ]
+  },
+  "GG_GWANGJU": {
+    "en": [
+      "Gwangju (Gyeonggi)",
+      "Namhansanseong Fortress"
+    ],
+    "ja": [
+      "広州（京畿道）",
+      "南漢山城"
+    ]
+  },
+  "YANGJU": {
+    "en": [
+      "Yangju",
+      "Chang Ucchin Museum of Art"
+    ],
+    "ja": [
+      "楊州",
+      "楊州市立張旭鎮美術館"
+    ]
+  },
+  "POCHEON": {
+    "en": [
+      "Pocheon",
+      "Pocheon Art Valley"
+    ],
+    "ja": [
+      "抱川",
+      "抱川アートバレー"
+    ]
+  },
+  "YEOJU": {
+    "en": [
+      "Yeoju",
+      "Silleuksa Temple"
+    ],
+    "ja": [
+      "驪州",
+      "神勒寺"
+    ]
+  },
+  "CHUNCHEON": {
+    "en": [
+      "Chuncheon",
+      "Soyanggang Skywalk"
+    ],
+    "ja": [
+      "春川",
+      "昭陽江スカイウォーク"
+    ]
+  },
+  "WONJU": {
+    "en": [
+      "Wonju",
+      "Sogeumsan Suspension Bridge"
+    ],
+    "ja": [
+      "原州",
+      "小金山吊り橋"
+    ]
+  },
+  "GANGNEUNG": {
+    "en": [
+      "Gangneung",
+      "Gyeongpodae Pavilion"
+    ],
+    "ja": [
+      "江陵",
+      "鏡浦台"
+    ]
+  },
+  "DONGHAE": {
+    "en": [
+      "Donghae",
+      "Chuam Candlestick Rock"
+    ],
+    "ja": [
+      "東海",
+      "湫岩ろうそく岩"
+    ]
+  },
+  "TAEBAEK": {
+    "en": [
+      "Taebaek",
+      "Taebaeksan Mountain"
+    ],
+    "ja": [
+      "太白",
+      "太白山"
+    ]
+  },
+  "SOKCHO": {
+    "en": [
+      "Sokcho",
+      "Gwongeumseong Fortress"
+    ],
+    "ja": [
+      "束草",
+      "雪岳山・権金城"
+    ]
+  },
+  "SAMCHEOK": {
+    "en": [
+      "Samcheok",
+      "Haesindang Park"
+    ],
+    "ja": [
+      "三陟",
+      "海神堂公園"
+    ]
+  },
+  "CHEONGJU": {
+    "en": [
+      "Cheongju",
+      "Cheongnamdae Villa"
+    ],
+    "ja": [
+      "清州",
+      "青南台"
+    ]
+  },
+  "CHUNGJU": {
+    "en": [
+      "Chungju",
+      "Tangeumdae Terrace"
+    ],
+    "ja": [
+      "忠州",
+      "弾琴台"
+    ]
+  },
+  "JECHEON": {
+    "en": [
+      "Jecheon",
+      "Cheongpung Lake"
+    ],
+    "ja": [
+      "堤川",
+      "清風湖"
+    ]
+  },
+  "CHEONAN": {
+    "en": [
+      "Cheonan",
+      "Independence Hall of Korea"
+    ],
+    "ja": [
+      "天安",
+      "独立記念館"
+    ]
+  },
+  "GONGJU": {
+    "en": [
+      "Gongju",
+      "Gongsanseong Fortress"
+    ],
+    "ja": [
+      "公州",
+      "公山城"
+    ]
+  },
+  "BOREONG": {
+    "en": [
+      "Boryeong",
+      "Daecheon Beach"
+    ],
+    "ja": [
+      "保寧",
+      "大川海水浴場"
+    ]
+  },
+  "ASAN": {
+    "en": [
+      "Asan",
+      "Hyeonchungsa Shrine"
+    ],
+    "ja": [
+      "牙山",
+      "顕忠祠"
+    ]
+  },
+  "SEOSAN": {
+    "en": [
+      "Seosan",
+      "Haemieupseong Fortress"
+    ],
+    "ja": [
+      "瑞山",
+      "海美邑城"
+    ]
+  },
+  "NONSAN": {
+    "en": [
+      "Nonsan",
+      "Tapjeong Lake Suspension Bridge"
+    ],
+    "ja": [
+      "論山",
+      "塔亭湖吊り橋"
+    ]
+  },
+  "GYERYONG": {
+    "en": [
+      "Gyeryong",
+      "Sagye Historic House"
+    ],
+    "ja": [
+      "鶏龍",
+      "沙渓古宅"
+    ]
+  },
+  "DANGJIN": {
+    "en": [
+      "Dangjin",
+      "Sapgyo Lake Resort"
+    ],
+    "ja": [
+      "唐津",
+      "挿橋湖観光地"
+    ]
+  },
+  "JEONJU": {
+    "en": [
+      "Jeonju",
+      "Jeonju Hanok Village"
+    ],
+    "ja": [
+      "全州",
+      "全州韓屋村"
+    ]
+  },
+  "GUNSAN": {
+    "en": [
+      "Gunsan",
+      "Gunsan Modern History Museum"
+    ],
+    "ja": [
+      "群山",
+      "群山近代歴史博物館"
+    ]
+  },
+  "IKSAN": {
+    "en": [
+      "Iksan",
+      "Mireuksa Temple Site"
+    ],
+    "ja": [
+      "益山",
+      "弥勒寺址"
+    ]
+  },
+  "JEONGEUP": {
+    "en": [
+      "Jeongeup",
+      "Naejangsan Mountain"
+    ],
+    "ja": [
+      "井邑",
+      "内蔵山"
+    ]
+  },
+  "NAMWON": {
+    "en": [
+      "Namwon",
+      "Gwanghalluwon Garden"
+    ],
+    "ja": [
+      "南原",
+      "広寒楼苑"
+    ]
+  },
+  "GIMJE": {
+    "en": [
+      "Gimje",
+      "Byeokgolje Reservoir"
+    ],
+    "ja": [
+      "金堤",
+      "碧骨堤"
+    ]
+  },
+  "MOKPO": {
+    "en": [
+      "Mokpo",
+      "Mokpo Marine Cable Car"
+    ],
+    "ja": [
+      "木浦",
+      "木浦海上ケーブルカー"
+    ]
+  },
+  "YEOSU": {
+    "en": [
+      "Yeosu",
+      "Odongdo Island"
+    ],
+    "ja": [
+      "麗水",
+      "梧桐島"
+    ]
+  },
+  "SUNCHEON": {
+    "en": [
+      "Suncheon",
+      "Suncheon Bay National Garden"
+    ],
+    "ja": [
+      "順天",
+      "順天湾国家庭園"
+    ]
+  },
+  "NAJU": {
+    "en": [
+      "Naju",
+      "Geumseonggwan Hall"
+    ],
+    "ja": [
+      "羅州",
+      "錦城館"
+    ]
+  },
+  "GWANGYANG": {
+    "en": [
+      "Gwangyang",
+      "Gwangyang Maehwa Village"
+    ],
+    "ja": [
+      "光陽",
+      "光陽梅花村"
+    ]
+  },
+  "POHANG": {
+    "en": [
+      "Pohang",
+      "Hands of Harmony at Homigot"
+    ],
+    "ja": [
+      "浦項",
+      "虎尾串・相生の手"
+    ]
+  },
+  "GYEONGJU": {
+    "en": [
+      "Gyeongju",
+      "Bulguksa Temple"
+    ],
+    "ja": [
+      "慶州",
+      "仏国寺"
+    ]
+  },
+  "GIMCHEON": {
+    "en": [
+      "Gimcheon",
+      "Jikjisa Temple"
+    ],
+    "ja": [
+      "金泉",
+      "直指寺"
+    ]
+  },
+  "ANDONG": {
+    "en": [
+      "Andong",
+      "Hahoe Folk Village"
+    ],
+    "ja": [
+      "安東",
+      "河回村"
+    ]
+  },
+  "GUMI": {
+    "en": [
+      "Gumi",
+      "Geumosan Mountain"
+    ],
+    "ja": [
+      "亀尾",
+      "金烏山"
+    ]
+  },
+  "YEONGJU": {
+    "en": [
+      "Yeongju",
+      "Buseoksa Temple"
+    ],
+    "ja": [
+      "栄州",
+      "浮石寺"
+    ]
+  },
+  "YEONGCHEON": {
+    "en": [
+      "Yeongcheon",
+      "Bohyeonsan Observatory"
+    ],
+    "ja": [
+      "永川",
+      "普賢山天文台"
+    ]
+  },
+  "SANGJU": {
+    "en": [
+      "Sangju",
+      "Gyeongcheon Island"
+    ],
+    "ja": [
+      "尚州",
+      "擎天島"
+    ]
+  },
+  "MUNGYEONG": {
+    "en": [
+      "Mungyeong",
+      "Mungyeong Saejae Pass"
+    ],
+    "ja": [
+      "聞慶",
+      "聞慶セジェ"
+    ]
+  },
+  "GYEONGSAN": {
+    "en": [
+      "Gyeongsan",
+      "Gatbawi Buddha"
+    ],
+    "ja": [
+      "慶山",
+      "八公山カッパウィ"
+    ]
+  },
+  "CHANGWON": {
+    "en": [
+      "Changwon",
+      "Junam Reservoir"
+    ],
+    "ja": [
+      "昌原",
+      "注南貯水池"
+    ]
+  },
+  "JINJU": {
+    "en": [
+      "Jinju",
+      "Jinjuseong Fortress"
+    ],
+    "ja": [
+      "晋州",
+      "晋州城"
+    ]
+  },
+  "TONGYEONG": {
+    "en": [
+      "Tongyeong",
+      "Dongpirang Mural Village"
+    ],
+    "ja": [
+      "統営",
+      "トンピラン壁画村"
+    ]
+  },
+  "SACHEON": {
+    "en": [
+      "Sacheon",
+      "Sacheon Ocean Cable Car"
+    ],
+    "ja": [
+      "泗川",
+      "泗川海上ケーブルカー"
+    ]
+  },
+  "GIMHAE": {
+    "en": [
+      "Gimhae",
+      "Tomb of King Suro"
+    ],
+    "ja": [
+      "金海",
+      "首露王陵"
+    ]
+  },
+  "MIRYANG": {
+    "en": [
+      "Miryang",
+      "Yeongnamnu Pavilion"
+    ],
+    "ja": [
+      "密陽",
+      "嶺南楼"
+    ]
+  },
+  "GEOJE": {
+    "en": [
+      "Geoje",
+      "Windy Hill"
+    ],
+    "ja": [
+      "巨済",
+      "風の丘"
+    ]
+  },
+  "YANGSAN": {
+    "en": [
+      "Yangsan",
+      "Tongdosa Temple"
+    ],
+    "ja": [
+      "梁山",
+      "通度寺"
+    ]
+  },
+  "JEJU": {
+    "en": [
+      "Jeju",
+      "Yongduam Rock"
+    ],
+    "ja": [
+      "済州",
+      "龍頭岩"
+    ]
+  },
+  "SEOGWIPO": {
+    "en": [
+      "Seogwipo",
+      "Seongsan Ilchulbong Peak"
+    ],
+    "ja": [
+      "西帰浦",
+      "城山日出峰"
+    ]
+  }
+}
